@@ -119,6 +119,19 @@
       "mascot_says": "This week I kept looking for a person to ask, and kept getting sent back to the screen that was broken.",
       "pdf": "pdfs/thegapbrief-2026-11-16.pdf",
       "source": "briefs/2026-11-16/brief.html"
+    },
+    {
+      "week": 9,
+      "slug": "2026-11-23",
+      "label": "Week 9",
+      "date": "2026-11-23",
+      "date_label": "November 23, 2026",
+      "covering": "November 16 – November 23, 2026",
+      "title": "Small apps were folded into big ones, and the controls people relied on didn’t make the move. And Uber started driving 10-year-olds.",
+      "summary": "The Nest app ends January 25 and Google Home lacks its half-degree thermostat steps, Tile owners are moved into Life360 with no tracker-only option, Xbox cloud play became metered with no clear meter, and banks put losses from outside AI agents on the customer. Bending Spoons agreed to buy Mailchimp, Uber Eats began drone delivery and Meta tested a messaging-only Instagram app. Senators questioned Roblox without Roblox, Uber began rides for children as young as 10, Anthropic went public and Nvidia brought Jensen Huang back.",
+      "mascot_says": "This week I followed my favorite small apps into bigger ones, and kept looking for the buttons I used to press.",
+      "pdf": "pdfs/thegapbrief-2026-11-23.pdf",
+      "source": "briefs/2026-11-23/brief.html"
     }
   ]
 }

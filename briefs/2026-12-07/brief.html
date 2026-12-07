@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TheGapBrief — Week 11 · December 7, 2026</title>
+<link rel="stylesheet" href="../brief.css">
+</head>
+<body>
+
+<header class="masthead">
+  <img class="mascot" src="../../assets/gappy.svg" alt="Gappy, the scout fox">
+  <div class="mast-text">
+  <p class="kicker">TheGapBrief — Week 11 · December 7, 2026</p>
+  <h1>Updates people couldn’t refuse broke beds, dashboards and sign-ins. And AI labs found weak spots in the internet’s encryption.</h1>
+  <p class="dek">Product gaps, emerging markets, kids’ apps, and AI updates from November 30 – December 7, 2026.</p>
+  <p class="meta">Items are ranked within each section, most important first. Every claim links to its source; numbers appear only where a cited source states them. Review counts come from the cited review analyses, not from us.</p>
+  </div>
+</header>
+
+<p class="intro">This week’s gaps share one pattern: a change arrived from the company’s side, and the people using the product had no way to decline it or roll it back. A firmware update stopped some Eight Sleep beds, a Shelly redesign installed itself, and Google Authenticator crashed for some iPhone users. Elsewhere, Cyber Monday set an online record, Bolt agreed to take over Bird and Spin markets in North America, Waymo opened teen accounts in six more cities, and OpenAI and Anthropic said their unreleased models had found weaknesses in some of the cryptography that protects the internet.</p>
+
+<ul class="contents">
+  <li class="c-gaps"><span class="dot"></span>Gaps · missing pieces in real products (6)</li>
+  <li class="c-markets"><span class="dot"></span>Markets · what is emerging (6)</li>
+  <li class="c-kids"><span class="dot"></span>Kids · popular, growing, missing (6)</li>
+  <li class="c-ai"><span class="dot"></span>AI · the week’s key updates (6)</li>
+</ul>
+
+<section class="s-gaps" data-section="gaps">
+<h2><span class="chip">Gaps</span>Missing gaps in real apps and products</h2>
+<p class="section-note">Real product, the missing piece, and why nobody covers it yet.</p>
+
+<div class="item">
+  <h3><span class="n">1.1</span>Eight Sleep: a firmware update stopped some beds, and they can’t be fixed remotely</h3>
+  <p><span class="label">Missing</span>A safe way back when a connected device’s update goes wrong. Eight Sleep confirmed to TechCrunch on November 30 that a firmware issue left some earlier Pod 3 and Pod 4 Hubs, the control units of its temperature-controlled mattress covers, unresponsive. Because they no longer respond, they can’t be fixed with another update; Eight Sleep is offering free repairs or replacements, even out of warranty.</p>
+  <p><span class="label">Evidence</span>TechCrunch says complaints date back to late October, a Reddit thread collected more than a dozen incidents, and owners posted on X in the last days of November. One owner called a two-week wait for a replacement “way too long to fix an own goal.”</p>
+  <p><span class="label">Why open</span>The fix for a device that can’t take another update is a new device in the mail, so owners go without the product in the meantime.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/">TechCrunch (Nov 30, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.2</span>Bank account applications: Social Security numbers sent to ad platforms, with no way for applicants to see it</h3>
+  <p><span class="label">Missing</span>A way for someone filling in a bank’s online application to know which outside companies receive what they type. Researchers at Melurna told TechCrunch on December 3 that more than half a dozen US banks shared applicants’ details, including email addresses, phone numbers, Social Security numbers and in some cases driver’s license numbers, with third parties such as Reddit and X, even when the form was never submitted.</p>
+  <p><span class="label">Evidence</span>TechCrunch confirmed the finding at CIT Bank with a dummy SSN whose hash matched the one sent to X. Northwest Bank said it paused the “marketing campaign” after being contacted; the researchers say only one of the eight banks they notified removed the code. Reddit says the data is hashed; the FTC has said “hashes aren’t ‘anonymous’.”</p>
+  <p><span class="label">Why open</span>Tracking tags run inside the bank’s own page, so neither the applicant nor, it seems, some banks see what leaves until an outside researcher inspects the network traffic.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/">TechCrunch (Dec 3, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.3</span>Shelly: a smart-home app redesign installed itself, and the old screens have about three months left</h3>
+  <p><span class="label">Missing</span>A choice about when to take a redesign of the app that runs your home. Shelly released Smart Control 4.0.0 on December 2; by December 4 its founder, Dimitar Dimitrov, posted that the new interface had made everyday tasks harder for many users and that he takes responsibility. The old interface is back as a web app, with an in-app switch planned for December 7, but Shelly plans to retire it within about three months.</p>
+  <p><span class="label">Evidence</span>On Shelly’s forum, users reported that line charts and add-on sensor readings disappeared from the dashboard, which they say holds no more than 12 devices. Some said the app updated itself before they could decide; one said they were considering moving all 50 of their Shelly devices to Home Assistant.</p>
+  <p><span class="label">Why open</span>Owners who run their devices through Home Assistant, MQTT or the local web page aren’t affected; everyone else depends on Shelly restoring the missing views before the old screens go away.</p>
+  <p class="src"><a href="https://en.soth.pl/news/shelly-brings-back-the-old-app-interface-after-the-smart-control-40-backlash-but-only-for-about-three-months">Soth.pl (Dec 5, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.4</span>Google Authenticator: when the code app crashes, sign-ins everywhere stop</h3>
+  <p><span class="label">Missing</span>A way to reach your two-factor codes when the app that holds them won’t open. Google said version 5.2.2 of Google Authenticator crashed on launch for a “small set” of iPhone users on iOS 27, leaving them unable to sign in to services that need its codes. Google halted the rollout and shipped a fix in 5.2.3 on December 1, saying codes stay intact after updating.</p>
+  <p><span class="label">Evidence</span>TechCrunch reports hundreds of complaints in Google’s support forums and on social media, with reinstalling or restarting the phone not helping. Google didn’t say how many people were affected.</p>
+  <p><span class="label">Why open</span>The app is the second factor, so when it fails the usual way back into an account is the thing that’s broken; recovery depends on backup codes people saved in advance, or on waiting for the fix.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/">TechCrunch (Dec 1, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.5</span>Kindle in India: the store closes, UPI goes, and borrowed books leave libraries</h3>
+  <p><span class="label">Missing</span>A local way to keep buying for a Kindle. Amazon emailed customers on December 1 that from February 27, 2027, people in India must buy Kindle e-books through Amazon’s US storefront with internationally enabled cards or Amazon.com gift cards. UPI payments, Kindle Unlimited and Prime Reading end in India, and books borrowed through those programs will be removed from libraries when access ends.</p>
+  <p><span class="label">Evidence</span>Purchased books stay, and Amazon says it will keep selling and supporting Kindle devices in India. Its FAQ says prices for much of the catalog should stay the same, but publishers can set regional prices and banks may add foreign-transaction fees; Amazon.in gift card balances can no longer be used for e-books.</p>
+  <p><span class="label">Why open</span>Kindle books are tied to Amazon’s store, so readers can’t take their library to a seller that accepts UPI; TechCrunch notes the only routes around it are jailbreaking or buying DRM-free elsewhere.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/">TechCrunch (Dec 1, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.6</span>Spotify: the monthly Sound Capsule became weekly stats, and past months went with it</h3>
+  <p><span class="label">Missing</span>A monthly view of listening history, and a way to keep the old ones. Spotify has replaced Sound Capsule, a monthly summary for Premium users, with weekly Listening Stats. Unstar read 200 negative Google Play reviews about the change, 171 of them from Brazil between November 25 and December 2, peaking on December 1, the day the monthly capsule would have appeared.</p>
+  <p><span class="label">Evidence</span>In Unstar’s Brazilian sample the change accounts for 29% of one- to three-star reviews. Ten Brazilian reviewers say past months’ capsules are gone, and ten say they will cancel or have switched. Spotify’s template replies say the capsule is “evolving into listening stats” and don’t say the monthly view will return.</p>
+  <p><span class="label">Why open</span>Spotify holds the listening history, and Wrapped covers only the year; for these users the monthly record existed only inside the feature that was removed.</p>
+  <p class="src"><a href="https://unstar.app/blog/spotify-sound-capsule-gone-weekly-listening-stats-capsula-sonora-reviews-2026">Unstar: Spotify Sound Capsule reviews (Dec 4, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-markets" data-section="markets">
+<h2><span class="chip">Markets</span>Emerging markets in apps and digital products</h2>
+<p class="section-note">What is actually showing up: new categories, rounds, launches, and the forces creating demand.</p>
+
+<div class="item">
+  <h3><span class="n">2.1</span>Cyber Monday becomes the first $15 billion online shopping day</h3>
+  <p>Adobe Analytics says US shoppers spent $15.6 billion online on Cyber Monday, up 9.5% from last year and above its $15.1 billion forecast, and $48.6 billion across the five days from Thanksgiving. Adobe also says traffic to retail sites from AI services rose 91% and converted 72% better than other traffic. GlobalData’s Neil Saunders told CBS News that higher prices flatter the totals.</p>
+  <p class="src"><a href="https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record">Adobe (Dec 1, 2026)</a> · <a href="https://www.cbsnews.com/news/cyber-monday-online-spending-record-adobe-electronics-ai/">CBS News (Dec 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.2</span>Scooter apps consolidate: Bolt agrees to take over Bird and Spin markets</h3>
+  <p>On December 2, Estonia’s Bolt agreed with Third Lane Mobility, parent of Bird and Spin, to acquire selected North American operating markets along with the two rider apps and their technology. Terms and the list of markets weren’t disclosed, and the deal needs approval from cities, campuses and regulators. TechCrunch reports Bird had already pulled out of cities including Los Angeles, New York and San Francisco. Riders keep using the Bird and Spin apps for now.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/">TechCrunch (Dec 2, 2026)</a> · <a href="https://www.accessnewswire.com/newsroom/en/transportation/bolt-plans-to-expand-its-global-micromobility-footprint-by-acquiring-bird-and-spin-o-1548222">Bolt announcement (Dec 2, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.3</span>Streaming folds into one app: Hulu’s full catalog moves inside Disney+</h3>
+  <p>On December 1, Disney began rolling out a unified app in which all Hulu content, and Hulu + Live TV’s channels, DVR and guide, are available inside Disney+. The Hulu app and stand-alone plans continue. TechCrunch notes Disney has said combining the services can lower operating costs and open more ways to package advertising.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/">TechCrunch (Dec 1, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.4</span>Tracking apps add clinics: Flo launches telehealth and buys Elektra Health</h3>
+  <p>On December 3, cycle-tracking app Flo announced Flo Clinic, starting with perimenopause care, and the acquisition of menopause platform Elektra Health for undisclosed terms. Flo Clinic is expected to launch in early 2027 for US users over 18, with subscriptions and one-time visit fees. Flo says it has more than half a billion users worldwide; it was valued at more than $1 billion in 2024.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/">TechCrunch (Dec 3, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.5</span>Product scanners become review sites: Yuka opens shopper reviews</h3>
+  <p>From December 1, Yuka, the app that scores food and cosmetics by scanning barcodes, lets users post ratings, written reviews and photos for the 2 million personal care products in its database, across the 15 countries where it operates. Reviews appear next to Yuka’s score without changing it. Yuka says thousands of users have asked for reviews for years, and that it has 90 million users.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/">TechCrunch (Dec 1, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.6</span>Local events as a social app: Meta lists IRL</h3>
+  <p>TechCrunch reported on December 1 that an App Store listing for IRL, from Meta Platforms, shows an expected launch date of April 27, 2027. The app is for finding local events such as live music, markets, festivals and trivia nights, marking interest, and planning to go with friends. TechCrunch notes no single local events app dominates; younger users rely on Partiful, Eventbrite, or seeing events on TikTok and Instagram and messaging friends.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/">TechCrunch (Dec 1, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-kids" data-section="kids">
+<h2><span class="chip">Kids</span>Kids’ apps: popular, growing, missing</h2>
+<p class="section-note">What kids and families are using, what is growing, and what is still missing.</p>
+
+<div class="item">
+  <h3><span class="n">3.1</span>Popular: Lingokids moves up to third free, Townscaper reaches second paid</h3>
+  <p><span class="label">Popular</span>In Appfigures’ hourly US iPhone Kids chart (checked December 7), YouTube Kids and Toca Boca World hold the top two free spots; Lingokids moved up to third, ahead of LEGO Builder and Avatar World, and Netflix Playground is now 16th. Grossing is led by Toca Boca World, Lingokids, Bluey and Kiddopia, with Reading.com’s Learn to Read fifth. Stack the States still leads paid, with Townscaper second, Teach Your Monster to Read third and Heads Up! Charades for Kids fourth.</p>
+  <p class="src"><a href="https://app.appfigures.com/top-apps/ios-app-store/united-states/iphone/kids">Appfigures: Top Kids Apps, US iPhone</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.2</span>Missing: protection for teens’ chats as Character.AI’s data heads to an anonymous buyer</h3>
+  <p><span class="label">Missing</span>A new development on last week’s item. TechCrunch reported on December 1 that bankrupt Character.AI is auctioning data from 21 million US accounts, including conversations, IP addresses, location metadata and internal risk scores, and that its users included 2.1 million teens. The only disclosed bidder, Smirks and Pangs Acquisition LLC, was incorporated in Delaware one day before its bid was selected; it offers $10 million, with a $350,000 breakup fee if another bidder wins.</p>
+  <p><span class="label">Why open</span>Forty-two attorneys general have objected that a buyer won’t have to honor Character.AI’s privacy policy, and nothing in the sale process so far identifies who would hold minors’ conversations.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">TechCrunch (Dec 1, 2026)</a> · <a href="https://unstar.app/blog/character-ai-selling-chats-bankruptcy-auction-delete-account-reviews-2026">Unstar: Character.AI chat sale reviews (Dec 3, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.3</span>Growing: Waymo opens teen accounts in six more cities</h3>
+  <p><span class="label">Growing</span>On December 2, Waymo said 13- to 17-year-olds linked to a parent or guardian account can now hail driverless rides in Dallas, Houston, Miami, Orlando, San Antonio and Tampa, after Phoenix and Nashville. Teens can bring up to three guests aged 13 to 17; Waymo didn’t say how ages are verified. Uber already runs teen accounts and a pilot for children as young as 10.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/">TechCrunch (Dec 2, 2026)</a> · <a href="https://support.google.com/waymo/answer/19013937">Waymo Help</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.4</span>Growing: Roblox puts parental controls on the child’s own device</h3>
+  <p><span class="label">Growing</span>Roblox added Parent mode: when a child hits a setting that blocks them, they tap “Ask in Person,” and a parent can approve or deny on the same phone, tablet or console and set content, screen time, spending and chat limits behind a PIN, with no separate parent account. iTWire notes Parent mode works only when no parent account is linked, is rolling out gradually, and relies on the adult declaring they are the parent, unlike linked accounts, which need ID or a credit card.</p>
+  <p class="src"><a href="https://itwire.com/your-it-news/entertainment/roblox-puts-parental-controls-on-the-childs-own-device-for-christmas-as-australias-regulator-keeps-watching">iTWire (Dec 7, 2026)</a> · <a href="https://about.roblox.com/parental-controls">Roblox parental controls</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.5</span>Demand driver: Japan and US advocates look for alternatives to age bans</h3>
+  <p><span class="label">What changed</span>Nikkei reported on December 3 that Japan won’t impose a blanket age-based social media ban for children and will instead require large platforms to verify users’ ages; Nikkei notes age checks today are almost all self-reported. The same day in the US, the Electronic Privacy Information Center and Design It For Us released a model state law that bans addictive features and sets privacy by default, while dropping some of the stricter age-verification and content provisions that drew First Amendment challenges.</p>
+  <p><span class="label">Why it matters</span>Both put the work on platform design and verification rather than on keeping children off entirely, which raises demand for age checks that are more than a typed birthday.</p>
+  <p class="src"><a href="https://asia.nikkei.com/business/technology/japan-to-forgo-blanket-age-based-social-media-ban-for-children">Nikkei Asia (Dec 3, 2026)</a> · <a href="https://news.bgov.com/bloomberg-government-news/privacy-child-safety-groups-pitch-model-bill-to-state-lawmakers">Bloomberg Government (Dec 3, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.6</span>Missing: kids’ smartwatch listings parents can trust on what the watch tracks</h3>
+  <p><span class="label">Missing</span>Accurate feature lists for children’s smartwatches sold before the holidays. The Guardian reported on December 1 that an Amazon listing for a Barbie kids’ smartwatch advertised a calorie counter; a parent shopping for her six-year-old said she was shocked. After publication, Mattel said the watch, made by licensee Accutime, has no calorie counting and the description was “inaccurate,” and Accutime deleted a promo video for its licensed range that said the watches count calories.</p>
+  <p><span class="label">Why open</span>Pediatric and eating-disorder experts quoted by The Guardian say children shouldn’t track calories at all, but parents can only go by listings that, in this case, the brand itself says were wrong.</p>
+  <p class="src"><a href="https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature">The Guardian (Dec 1, amended Dec 5, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-ai" data-section="ai">
+<h2><span class="chip">AI</span>The most important AI updates this week</h2>
+<p class="section-note">What changed and why it matters.</p>
+
+<div class="item">
+  <h3><span class="n">4.1</span>AI labs find weaknesses in internet cryptography; the US urges post-quantum</h3>
+  <p><span class="label">What changed</span>On December 2, ONCD, the NSA and CISA said US AI companies had disclosed discoveries affecting some cryptography in use, assessed no immediate, widespread threat, and urged a faster move to post-quantum standards; the NSA told national security system operators to accelerate now. On December 5, OpenAI and Anthropic said researchers at each company, testing unreleased models, separately found weaknesses “in the underlying mathematics” that “have always existed,” not affecting NIST’s post-quantum standards. Both are moving their own migration up to the first half of 2027.</p>
+  <p><span class="label">Why it matters</span>A cryptography timeline usually set by quantum hardware is now being set by what AI models can find.</p>
+  <p class="src"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI and Anthropic (Dec 5, 2026)</a> · <a href="https://ebs.publicnow.com/view/7795327F6B8A9848347534D90A5710AF736D00E4">ONCD, NSA and CISA (Dec 2, 2026)</a> · <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch (Dec 5, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.2</span>Perplexity documents an autonomous AI attack aimed at frontier-model access</h3>
+  <p><span class="label">What changed</span>On December 2, Perplexity published a postmortem of a roughly two-week attack, run through the open-source agent harness Cairn, that tried to steal cloud credentials for Amazon Bedrock. BleepingComputer reports peaks of about 48,000 requests in 13 minutes. Perplexity says its controls held, but the attacker’s exposed server showed breaches at two other unnamed companies, based on the agent’s own logs.</p>
+  <p><span class="label">Why it matters</span>One operator prompt produced hundreds of self-directed tasks, and the target was access to models themselves, so AI API keys are now worth stealing in their own right.</p>
+  <p class="src"><a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity (Dec 2, 2026)</a> · <a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">BleepingComputer (Dec 2, 2026)</a> · <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/">TechCrunch (Dec 2, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.3</span>ChatGPT Plus gets Dots, an agent that can sign in and pay</h3>
+  <p><span class="label">What changed</span>On December 2, OpenAI opened its Dots agent to ChatGPT Plus subscribers, including in the EEA, UK and Switzerland. Dots runs on its own virtual computer and connects to more than 10,000 plug-ins; it can now use password managers such as 1Password to sign in for users, and US Plus subscribers can let it buy through ChatGPT’s Wallet. Android Authority reports complaints about the redesigned mobile app that rolled out alongside, including a removed New chat button.</p>
+  <p><span class="label">Why it matters</span>Sign-in and payment are the two steps that turn an assistant into something that acts for you, and they now reach the mass-market tier.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">TechCrunch (Dec 2, 2026)</a> · <a href="https://www.androidauthority.com/chatgpt-mobile-redesign-user-complaints-3743460/">Android Authority (Dec 7, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.4</span>Claude goes on-premises, and Amazon releases open-weight Ergo</h3>
+  <p><span class="label">What changed</span>At re:Invent, AWS and Anthropic said on December 2 that enterprises can run Claude in their own data centers for the first time, through AWS AI Factories and Bedrock, with Nitro v7 hardware isolation so neither AWS nor Anthropic can access prompts, outputs or files. A day earlier Amazon released Ergo, its first open-weight model, at 1.1 trillion parameters, built for long agent tasks and pitched as a way to keep prompts and data, the “context exhaust,” private.</p>
+  <p><span class="label">Why it matters</span>Where prompts go has become a buying criterion, and closed models are now offered on the same terms as open ones: inside the customer’s own infrastructure.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch (Dec 2, 2026)</a> · <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch (Dec 1, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.5</span>YouTube and Instagram cut pay and reach for AI content</h3>
+  <p><span class="label">What changed</span>On December 4, YouTube said it is rolling out changes that exclude fully AI-generated tracks from subscription payouts on YouTube and YouTube Music, and started a tool that scans for AI simulations of participating artists’ singing voices so they can request removal; ad revenue isn’t covered. On December 2, Instagram said realistic AI content without a disclosure won’t be recommended to new audiences, and profiles that repeatedly skip the label lose recommendation eligibility.</p>
+  <p><span class="label">Why it matters</span>After Tidal’s removal policy last week, platforms are acting on AI content through money and reach rather than outright bans, which puts the weight on how well they detect it.</p>
+  <p class="src"><a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube (Dec 4, 2026)</a> · <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">TechCrunch (Dec 5, 2026)</a> · <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">TechCrunch (Dec 2, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.6</span>OpenAI’s embedded safety evaluators dispute how much they can see</h3>
+  <p><span class="label">What changed</span>On December 4, Apollo Research’s head of research, Alex Meinke, said OpenAI had interpreted the scope of Apollo’s assessment as “one part of one model’s training.” OpenAI’s head of research, Mark Chen, called that a mischaracterization, saying evaluators have its highest-compute RL run to date, training transcripts, checkpoints, monitors and staff, and can ask for more.</p>
+  <p><span class="label">Why it matters</span>OpenAI argues hosted outside evaluators can stand in for government review, so the pilot’s first public dispute is a test of that argument.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">TechCrunch (Dec 4, 2026)</a></p>
+</div>
+</section>
+
+<p class="colophon">TheGapBrief is published by Open Mind Innovations LLC. Week 11 covers November 30 – December 7, 2026. Rankings reflect our judgment of importance; chart positions are snapshots from the cited trackers, not download counts. Company-reported figures are labeled as such.</p>
+</body>
+</html>

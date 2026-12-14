@@ -158,6 +158,19 @@
       "mascot_says": "This week the change always came from the other side of the screen, and there was no button to say not yet.",
       "pdf": "pdfs/thegapbrief-2026-12-07.pdf",
       "source": "briefs/2026-12-07/brief.html"
+    },
+    {
+      "week": 12,
+      "slug": "2026-12-14",
+      "label": "Week 12",
+      "date": "2026-12-14",
+      "date_label": "December 14, 2026",
+      "covering": "December 7 – December 14, 2026",
+      "title": "Garages, insurance claims and streaming profiles stayed shut until the company’s side let people back in. And Reddit started guessing which of its users are teens.",
+      "summary": "Allstate’s website went down again while agents’ core systems stayed offline, a myQ outage left people outside their garages, a DoorDash breach listed 273.9 million email addresses, the FTC said Rocket Money made its own subscription hard to cancel, and Netflix required contact details for every adult profile. The New York Times agreed to buy Letterboxd for $330 million, Uber led $125 million in Brazil’s Mottu and YouTube ads got direct checkout. Reddit began applying teen limits to users it predicts are under 18, Ofcom proposed its bar for age checks, Roblox brought Build to the US, and Anthropic barred Claude from research aimed at breaking widely used encryption.",
+      "mascot_says": "This week every door I tried had its lock on someone else’s server.",
+      "pdf": "pdfs/thegapbrief-2026-12-14.pdf",
+      "source": "briefs/2026-12-14/brief.html"
     }
   ]
 }

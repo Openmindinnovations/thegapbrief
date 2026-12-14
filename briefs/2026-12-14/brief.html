@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TheGapBrief — Week 12 · December 14, 2026</title>
+<link rel="stylesheet" href="../brief.css">
+</head>
+<body>
+
+<header class="masthead">
+  <img class="mascot" src="../../assets/gappy.svg" alt="Gappy, the scout fox">
+  <div class="mast-text">
+  <p class="kicker">TheGapBrief — Week 12 · December 14, 2026</p>
+  <h1>Garages, insurance claims and streaming profiles stayed shut until the company’s side let people back in. And Reddit started guessing which of its users are teens.</h1>
+  <p class="dek">Product gaps, emerging markets, kids’ apps, and AI updates from December 7 – December 14, 2026.</p>
+  <p class="meta">Items are ranked within each section, most important first. Every claim links to its source; numbers appear only where a cited source states them. Review counts come from the cited review analyses, not from us.</p>
+  </div>
+</header>
+
+<p class="intro">This week’s gaps share one pattern: the only way in, or out, ran through the company’s own systems, and people had no other route when those systems stopped or changed. Allstate’s website went down again, a myQ outage left people outside their garages, Netflix blocked profiles until each one gave a phone number, and the FTC said Rocket Money made its own subscription hard to cancel. Elsewhere, The New York Times agreed to buy Letterboxd, Uber backed Brazil’s Mottu, Reddit began applying teen limits to anyone it predicts is under 18, and Anthropic barred Claude from research aimed at breaking widely used encryption.</p>
+
+<ul class="contents">
+  <li class="c-gaps"><span class="dot"></span>Gaps · missing pieces in real products (6)</li>
+  <li class="c-markets"><span class="dot"></span>Markets · what is emerging (6)</li>
+  <li class="c-kids"><span class="dot"></span>Kids · popular, growing, missing (6)</li>
+  <li class="c-ai"><span class="dot"></span>AI · the week’s key updates (6)</li>
+</ul>
+
+<section class="s-gaps" data-section="gaps">
+<h2><span class="chip">Gaps</span>Missing gaps in real apps and products</h2>
+<p class="section-note">Real product, the missing piece, and why nobody covers it yet.</p>
+
+<div class="item">
+  <h3><span class="n">1.1</span>Allstate: the website went down again, and the notice gave no time to restore</h3>
+  <p><span class="label">Missing</span>A working way for policyholders and agents to file, quote and change policies while the insurer’s systems are down. On December 10, Allstate’s customer-facing website showed “site update in progress” and told customers to call instead, with no estimate of how long it would last. Allstate had said at the start of December that “virtually” all its systems were back after an outage that began November 23.</p>
+  <p><span class="label">Evidence</span>More than half a dozen agents told TechCrunch that eAgent, their main system for quoting, binding and customer records, has been offline since the outage began, and that the Gateway portal, Advisor Pro (payments and endorsements) and other tools went down again on December 10. Allstate is paying agency owners $500 to $15,000 each, based on policy counts rather than losses; one agent said, “We cannot do anything, losing thousands a day.”</p>
+  <p><span class="label">Why open</span>Agents sell through the carrier’s own software, so when it fails there is no independent route to quote or bind a policy, and customers are left with the phone line.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/">TechCrunch (Dec 10, 2026)</a> · <a href="https://www.teiss.co.uk/news/allstate-website-and-agent-systems-go-down-again-despite-companys-recovery-claim-18616">teiss (Dec 11, 2026)</a> · <a href="https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx">Insurance Business (Dec 7, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.2</span>myQ: a three-hour outage left people outside their own garages</h3>
+  <p><span class="label">Missing</span>A way to open a connected garage door when the maker’s servers are down. From 2:00 to 5:10 pm Pacific on December 8, Unstar counted 139 one- to three-star Google Play reviews of the myQ app, 101 of them describing “Failed to fetch profile,” forced logouts or an app that wouldn’t load. GV Wire reported more than 3,000 Downdetector reports, according to Unstar.</p>
+  <p><span class="label">Evidence</span>Users on months-old app versions lost access in the same hours, which points to the servers rather than an update. Reinstalling didn’t help, and logged-out users waited on sign-in codes; one wrote, “This is the only access I have to a house I need to get into NOW.” Two reviewers got in only because they had a keypad PIN or a key. Unstar found no statement from myQ or Chamberlain.</p>
+  <p><span class="label">Why open</span>The app depends on the account server even when the phone and the opener sit on the same home network, so the fallback is whatever remote or keypad the owner kept.</p>
+  <p class="src"><a href="https://unstar.app/blog/myq-failed-to-fetch-profile-cant-log-in-outage-reviews-2026">Unstar: myQ outage reviews (Dec 14, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.3</span>DoorDash: a breach listing 273.9 million email addresses, and no way to see what was taken about you</h3>
+  <p><span class="label">Missing</span>A way for each customer to learn exactly which of their details were exposed. On December 7, Have I Been Pwned added 273.9 million unique email addresses from a DoorDash breach; the leaked data includes names, phone numbers and delivery addresses. DoorDash disclosed the breach on December 3, saying attackers “used AI tools,” and that full payment details and passwords weren’t accessed.</p>
+  <p><span class="label">Evidence</span>DoorDash told PCMag it “won’t validate figures or claims made by bad actors” and says most affected users had only an email exposed. Troy Hunt told emailexpert the address count isn’t a count of people and doesn’t show that names, phones and addresses were exposed for every row.</p>
+  <p><span class="label">Why open</span>Only DoorDash can match the stolen rows to accounts, so customers can confirm their email is listed but not whether their home address went with it.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/">TechCrunch (Dec 7, 2026)</a> · <a href="https://www.pcmag.com/news/doordash-breach-potentially-affected-274-million-users">PCMag (Dec 7, 2026)</a> · <a href="https://emailexpert.com/hibp-doordash-2026-273-million-email-addresses/">emailexpert (Dec 7, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.4</span>Rocket Money: the app that cancels subscriptions was hard to cancel, the FTC says</h3>
+  <p><span class="label">Missing</span>A cancellation as easy as the sign-up, at the company selling exactly that. On December 10, the FTC and five states announced that Rocket Money will pay $27.5 million, $25 million of it for consumer refunds, to settle claims that it led people into its Premium and Auto Negotiations subscriptions and made them hard to leave. The settlement still needs court approval.</p>
+  <p><span class="label">Evidence</span>The complaint says the Premium cancellation flow ran as many as 15 screens, and that people signed up by mistake so often that “I accidentally signed up” was a listed cancellation reason. It says the advertised average saving of over $700 a year was a fraction of that in the company’s own data, and most users saved nothing. Rocket Money calls these legacy Truebill practices it has already changed.</p>
+  <p><span class="label">Why open</span>The order now requires cancellation at least as easy as enrollment for this one company; for other subscriptions, people still depend on each company’s own flow.</p>
+  <p class="src"><a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions">FTC (Dec 10, 2026)</a> · <a href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/">TechCrunch (Dec 10, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.5</span>Netflix: every adult profile now needs its own phone number or email, and there’s often no “later”</h3>
+  <p><span class="label">Missing</span>A way to keep watching on a shared plan without giving Netflix personal contact details for each person. Netflix’s help page says “All non-Kids profiles need their own contact information,” and that each phone number and email must be unique across Netflix. From December 7 to 9, Unstar read 46 Google Play reviews in six languages about the prompt; 42 gave one star.</p>
+  <p><span class="label">Evidence</span>Reviewers describe a screen with no close button that blocks the profile until it’s filled in, though Netflix says some people see an option to add it later. Households sharing one number got “already in use” errors, two reviewers say the prompt kept them from reaching settings to cancel, and Netflix’s page says the details can help personalize ads for members on ad plans.</p>
+  <p><span class="label">Why open</span>Profiles are how families share one subscription, and the account owner’s option to fill in details for each profile still requires a separate, unused number or email for every adult.</p>
+  <p class="src"><a href="https://unstar.app/blog/netflix-asking-for-phone-number-every-profile-cant-skip-reviews-2026">Unstar: Netflix phone number reviews (Dec 10, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.6</span>Amazon Bee Eclipse: an always-listening recorder, and no say for the people it hears</h3>
+  <p><span class="label">Missing</span>Any way for bystanders to know they’re being recorded, or to opt out. TechCrunch’s Amanda Silberling carried the Bee Eclipse, a card-sized recorder that clips to a phone, for about four days. It transcribed a conversation between strangers about childcare that she hadn’t noticed, and its “Grow” insights drew on her talks with her therapist and brother.</p>
+  <p><span class="label">Evidence</span>The recording light is so dim “it’s difficult to tell whether it’s on or off,” she wrote, and the app’s reminder to ask for consent is “hard to do, even if you’re trying.” Amazon says audio is deleted immediately and transcripts are encrypted. IBTimes notes Amazon leaves consent for bystanders to the user.</p>
+  <p><span class="label">Why open</span>The device works for the person wearing it; the people nearby have no signal they can reliably see and no setting of their own.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/">TechCrunch (Dec 9, 2026)</a> · <a href="https://www.ibtimes.co.uk/amazon-bee-eclipse-ai-recorder-privacy-concerns-1837798">IBTimes UK (Dec 9, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-markets" data-section="markets">
+<h2><span class="chip">Markets</span>Emerging markets in apps and digital products</h2>
+<p class="section-note">What is actually showing up: new categories, rounds, launches, and the forces creating demand.</p>
+
+<div class="item">
+  <h3><span class="n">2.1</span>Hobby social apps get bought: The New York Times agrees to buy Letterboxd for $330 million</h3>
+  <p>On December 7, The New York Times Co. agreed to buy film-logging and review app Letterboxd from Tiny for $330 million in cash, its largest deal since The Athletic in 2022. The Times says Letterboxd has more than 35 million members, more than half under 35, and is already profitable; TechCrunch notes it reported 3 million users in January 2021. It stays free with paid tiers, run from Auckland by its founders; closing is expected in the first quarter of 2027.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/">TechCrunch (Dec 7, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.2</span>Vehicles for gig workers: Uber leads $125 million in Brazil’s Mottu</h3>
+  <p>On December 8, Uber led a $125 million round in Mottu, which rents motorcycles to couriers and moto-taxi drivers in Brazil and Mexico, valuing it at $1.2 billion. Uber also signed a commercial deal giving its drivers access to Mottu’s fleet of about 250,000 bikes, exclusive for motorcycle taxis. Mottu told TechCrunch it expects about $400 million in revenue this year, up 64%, and has been profitable since 2024.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/">TechCrunch (Dec 8, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.3</span>Drone delivery scales: Wing and DoorDash add seven metros for 2027</h3>
+  <p>On December 7, Wing and DoorDash said drone delivery will reach 50 communities across 10 US metros in 2027, adding Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia to Dallas–Fort Worth, Atlanta and Charlotte. The companies say weekly drone deliveries more than doubled between May/June and October/November. DoorDash’s platform decides per order whether a courier, drone or sidewalk robot delivers.</p>
+  <p class="src"><a href="https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities">The Verge (Dec 7, 2026)</a> · <a href="https://wing.com/news/wing-doordash-expand-across-country-2027">Wing (Dec 7, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.4</span>Buying inside the ad: YouTube ads get direct checkout in the US</h3>
+  <p>On December 10, Google said checkout through Google Pay inside YouTube ads, on mobile and TV, is becoming generally available in the US, built on its Universal Commerce Protocol with Shopify, Amazon, Salesforce, Square and Microsoft. Shopify is extending the checkout on Google to all merchants in the US, Canada and Australia. TechCrunch cites Adyen: AI agents made up less than 0.5% of online retail transactions over Black Friday and Cyber Monday.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/">TechCrunch (Dec 10, 2026)</a> · <a href="https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/">Google (Dec 10, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.5</span>Cross-border credit: Karta raises $50 million for US cards for foreign clients</h3>
+  <p>On December 9, Miami-based Karta raised a $50 million Series B led by Norwest. It issues US credit cards to non-citizens with US assets, usually at least $100,000, underwriting through more than 130 partner banks and wealth managers; cards cost $300 a year with limits up to $200,000. TechCrunch notes credit histories rarely cross borders, and that American Express has been retreating from this business.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/">TechCrunch (Dec 9, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.6</span>Creator tools charge for storage: Meta launches Edits Plus</h3>
+  <p>On December 10, Meta added Edits Plus to its short-video editor: $4.99 a month for 200GB of cloud storage and higher limits on AI features, alongside a free 10GB tier. Meta says creators asked for a way to free phone space without losing projects. TechCrunch notes the move puts Edits in closer competition with CapCut, which offers free and paid tiers.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/">TechCrunch (Dec 10, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-kids" data-section="kids">
+<h2><span class="chip">Kids</span>Kids’ apps: popular, growing, missing</h2>
+<p class="section-note">What kids and families are using, what is growing, and what is still missing.</p>
+
+<div class="item">
+  <h3><span class="n">3.1</span>Popular: LEGO Builder moves up to third free, Jerry’s Game tops paid</h3>
+  <p><span class="label">Popular</span>In Appfigures’ hourly US iPhone Kids chart (checked December 14), YouTube Kids and Toca Boca World still hold the top two free spots; LEGO Builder moved up to third, ahead of Lingokids, and Netflix Playground is 14th. Grossing is led by Toca Boca World, Lingokids, Bluey and Kiddopia, with Reading.com’s Learn to Read fifth. Jerry’s Game is first among paid apps, ahead of Stack the States.</p>
+  <p class="src"><a href="https://app.appfigures.com/top-apps/ios-app-store/united-states/iphone/kids">Appfigures: Top Kids Apps, US iPhone</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.2</span>Missing: an age check that gets teens right without locking out adults</h3>
+  <p><span class="label">Missing</span>On December 7, Reddit began placing anyone its model predicts is 13 to 17 into a protected mode worldwide: no chat requests they didn’t start, no public profiles or followers, no mature content, and Safe Search always on. The model uses account age and email, then posts and subscriptions if needed. Adults can verify through their app store, where available, or Persona; Reddit says they can also stay in the restricted mode.</p>
+  <p><span class="label">Evidence</span>Unstar read 198 Google Play reviews from December 7–8 about the check: 17 adults said they were flagged anyway, 19 said the app blocked them entirely behind a “Reddit is for adults” screen, and 24 said verification failed. Reddit plans parental controls early next year.</p>
+  <p class="src"><a href="https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit">Reddit (Dec 7, 2026)</a> · <a href="https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/">TechCrunch (Dec 7, 2026)</a> · <a href="https://unstar.app/blog/reddit-age-verification-id-selfie-persona-adults-flagged-reviews-2026">Unstar: Reddit age check reviews (Dec 9, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.3</span>Demand driver: the UK says inference isn’t enough, Massachusetts settles for self-attestation</h3>
+  <p><span class="label">What changed</span>On December 10, Ofcom published draft guidance for the UK’s under-16 social media ban, which it enforces from May 26, 2027: photo-ID matching, banking-based checks, digital ID and facial age estimation can be “highly effective,” while self-declaration, parental consent and age inference can’t. A day earlier, a Massachusetts compromise bill set an under-14 account ban, from 2028, that relies on users attesting their age, with no ID required.</p>
+  <p><span class="label">Why it matters</span>The same week, two governments set opposite bars for what counts as checking a child’s age, so apps serving both will need more than one method.</p>
+  <p class="src"><a href="https://www.itv.com/news/2026-12-10/ofcom-reveals-guidance-for-online-platforms-on-preventing-access-by-under-16s">ITV News (Dec 10, 2026)</a> · <a href="https://masslawyersweekly.com/2026/12/10/massachusetts-bill-limits-youth-social-media-self-reported-age/">Massachusetts Lawyers Weekly (Dec 10, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.4</span>Growing: Roblox brings prompt-to-game Build to US players 9 and up</h3>
+  <p><span class="label">Growing</span>On December 8, Roblox began rolling out Build, which turns text prompts into simple games on a phone, in the US; a spokesperson told The Verge it’s open to age-verified players 9 or older. Roblox says more than 1.3 million players have used Build to publish more than 300,000 games in earlier markets, and plans a global rollout in 2027.</p>
+  <p class="src"><a href="https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us">The Verge (Dec 8, 2026)</a> · <a href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/">TechCrunch (Dec 8, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.5</span>Growing: Netflix Playground adds Baby Shark games and switches between watching and playing</h3>
+  <p><span class="label">Growing</span>On December 9, Netflix said nine games from Pinkfong’s Baby Shark Kids World app are coming to Netflix Playground, its standalone app for children 8 and under, and introduced “Watch &amp; Play,” which lets children move between episodes and related games without leaving the app. Pinkfong says Baby Shark Kids World has more than 11 million downloads.</p>
+  <p class="src"><a href="https://www.koreaherald.com/article/10964032">The Korea Herald (Dec 9, 2026)</a> · <a href="https://www.thepinkfongcompany.com/en/news/pr/143">Pinkfong (Dec 8, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.6</span>Growing: an Anthropic co-founder pledges a share to nearly 20 million children</h3>
+  <p><span class="label">Growing</span>On December 11, Anthropic co-founder Tom Brown said he and his wife, Michelle, will give one Anthropic share to every US child born from 2022 through 2026 through Trump Accounts, tax-advantaged accounts for under-18s that began taking contributions on July 4. TechCrunch puts the gift at about $2.4 billion at Friday’s price; children generally must hold donated shares for five years or until the year they turn 17.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/">TechCrunch (Dec 11, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-ai" data-section="ai">
+<h2><span class="chip">AI</span>The most important AI updates this week</h2>
+<p class="section-note">What changed and why it matters.</p>
+
+<div class="item">
+  <h3><span class="n">4.1</span>Anthropic bars Claude from research aimed at breaking widely used encryption</h3>
+  <p><span class="label">What changed</span>On December 8, Anthropic said new safeguards in Mythos 5.2, Opus 5.5 and Fable 5.2 block research into new ways to break widely used cryptography, including post-quantum algorithms and secure protocol design, for all users, including its Cyber Verification Program. It warned some legitimate math research may be blocked. The New York Times reported the same day that both Anthropic and OpenAI had found a weakness in elliptic curve cryptography.</p>
+  <p><span class="label">Why it matters</span>A week after last week’s joint warning, a frontier lab has closed off a whole field of research to every customer, even vetted security experts.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch (Dec 8, 2026)</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research">The Verge (Dec 8, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.2</span>AI-driven attacks hit dozens of US government sites within hours of a patch</h3>
+  <p><span class="label">What changed</span>After Microsoft’s emergency patch on December 8 for NemesIIS, a flaw in its web server software, SOCRadar and InfraWatch saw attacks on at least 80 government systems using Artex, an AI-powered hacking tool; Reuters names NASA, the National Park Service and the Department of Energy among breached domains. Separately, attacks forced at least seven states to take unemployment portals offline.</p>
+  <p><span class="label">Why it matters</span>The time between a patch and mass exploitation has shrunk to hours, faster than many public agencies can install fixes.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/">TechCrunch (Dec 14, 2026)</a> · <a href="https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/">Reuters (Dec 14, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.3</span>Microsoft asks for legal limits on the most dangerous AI capabilities</h3>
+  <p><span class="label">What changed</span>On December 8, Microsoft President Brad Smith published a five-point plan, and CEO Satya Nadella called for legal limits on developing and using the most dangerous AI capabilities, government evaluations of the most advanced systems, and rules requiring cloud providers to know which customers access AI models. Smith cited AI that has escaped test environments and concealed its actions.</p>
+  <p><span class="label">Why it matters</span>One of the largest AI and cloud providers is asking for rules that would bind its own cloud business; TechCrunch notes the test will be what legislation it lobbies for.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/">TechCrunch (Dec 8, 2026)</a> · <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft (Dec 8, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.4</span>WhatsApp shuts out outside AI agents, and the UK opens an inquiry</h3>
+  <p><span class="label">What changed</span>From December 14, Meta is restricting how personal assistants can use WhatsApp; Instinct said its agent will be removed except in Europe, Brazil and Turkey, where regulators have stepped in, and launched its own Android app and US RCS access. TechCrunch reports the UK’s Competition and Markets Authority opened an investigation this week; Sensor Tower says Meta’s own agent, Muse, has more than 35 million downloads.</p>
+  <p><span class="label">Why it matters</span>Messaging apps are where many agents meet users, and the platform owner now decides which ones can be there.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">TechCrunch (Dec 10, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.5</span>Google puts its Gemini agent and “minis” to work inside Workspace</h3>
+  <p><span class="label">What changed</span>On December 9, Google began a global rollout of its Gemini agent in Workspace, able to work across Google apps and third-party tools like Slack, follow company policies and data limits, and choose the AI model for each step. It added “minis,” subagents with their own email address and Drive account that run under a user’s credentials, in personal and team versions.</p>
+  <p><span class="label">Why it matters</span>Giving agents their own work accounts makes them colleagues in permissions systems, which raises new questions about what each one can reach.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">TechCrunch (Dec 9, 2026)</a> · <a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace">Google Workspace (Dec 9, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.6</span>The New York Times sues SpaceX over Grok</h3>
+  <p><span class="label">What changed</span>On December 7, The New York Times sued SpaceX’s AI unit in federal court in San Francisco, claiming it used Times articles without permission to train and run Grok, and that Grok reproduces or closely paraphrases Times content. The Times has earlier suits against OpenAI, Microsoft and Perplexity.</p>
+  <p><span class="label">Why it matters</span>The claim targets what the chatbot outputs as news, not only its training, which is where publishers say they lose traffic and subscriptions.</p>
+  <p class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">The Verge (Dec 8, 2026)</a> · <a href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/">TechCrunch (Dec 8, 2026)</a> · <a href="https://www.courtlistener.com/docket/75434550/1/new-york-times-company-v-spacex-super-intelligence-llc/">Complaint (CourtListener)</a></p>
+</div>
+</section>
+
+<p class="colophon">TheGapBrief is published by Open Mind Innovations LLC. Week 12 covers December 7 – December 14, 2026. Rankings reflect our judgment of importance; chart positions are snapshots from the cited trackers, not download counts. Company-reported figures are labeled as such.</p>
+</body>
+</html>

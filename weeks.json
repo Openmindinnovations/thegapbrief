@@ -171,6 +171,19 @@
       "mascot_says": "This week every door I tried had its lock on someone else’s server.",
       "pdf": "pdfs/thegapbrief-2026-12-14.pdf",
       "source": "briefs/2026-12-14/brief.html"
+    },
+    {
+      "week": 13,
+      "slug": "2026-12-21",
+      "label": "Week 13",
+      "date": "2026-12-21",
+      "date_label": "December 21, 2026",
+      "covering": "December 14 – December 21, 2026",
+      "title": "A ring filled iPhones with junk, lights took orders from a stranger, and Search stopped at page three without a sign-in. And regulators drew hard lines around kids’ apps.",
+      "summary": "An Oura sync bug filled iPhones with up to 70 GB of junk data, a HotSchedules outage locked restaurant teams out of schedules, a Govee flaw exposed 15 million smart-light accounts, Klarna agreed to a $16 million FTC order over excluded refunds, and Google Search cut off signed-out desktop users after page three. Ramp raised $3 billion at $78 billion, Monzo raised $500 million, Spotify added cloud streaming for local audio, NC agreed to buy 70% of Scrambly, and Kodiak began daily driverless freight runs. The EU fined TikTok €1.91 billion, the FTC hit Google with a $1 billion COPPA settlement over AI for kids, Meta set a two-hour daily teen cap, and Anthropic moved to block LLM pretraining research in Claude.",
+      "mascot_says": "This week every shortcut to the cloud left people with no local switch when things went sideways.",
+      "pdf": "pdfs/thegapbrief-2026-12-21.pdf",
+      "source": "briefs/2026-12-21/brief.html"
     }
   ]
 }

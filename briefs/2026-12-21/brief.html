@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TheGapBrief — Week 13 · December 21, 2026</title>
+<link rel="stylesheet" href="../brief.css">
+<style>.item { break-inside: avoid; page-break-inside: avoid; }</style>
+</head>
+<body>
+
+<header class="masthead">
+  <img class="mascot" src="../../assets/gappy.svg" alt="Gappy, the scout fox">
+  <div class="mast-text">
+  <p class="kicker">TheGapBrief — Week 13 · December 21, 2026</p>
+  <h1>A ring filled iPhones with junk, lights took orders from a stranger, and Search stopped at page three without a sign-in. And regulators drew hard lines around kids’ apps.</h1>
+  <p class="dek">Product gaps, emerging markets, kids’ apps, and AI updates from December 14 – December 21, 2026.</p>
+  <p class="meta">Items are ranked within each section, most important first. Every claim links to its source; numbers appear only where a cited source states them. Chart positions are snapshots from the cited tracker, not download counts.</p>
+  </div>
+</header>
+
+<p class="intro">This week’s product gaps show what happens when everyday hardware and cloud services break with no local fallback: an Oura sync bug filled iPhones with up to 70 GB of junk data, a HotSchedules security outage locked restaurant teams out of shift rosters for days, a Govee flaw let a researcher control smart lights across 15 million accounts, Klarna settled an FTC case over excluded refunds, and Google Search began cutting off signed-out desktop users after page three. Elsewhere, Ramp raised $3 billion, Monzo raised $500 million, Kodiak began daily driverless freight runs, regulators hit TikTok (€1.91 billion) and Google ($1 billion) over children’s apps, Meta set a two-hour daily cap for teens, and Anthropic moved to block LLM pretraining research in Claude.</p>
+
+<ul class="contents">
+  <li class="c-gaps"><span class="dot"></span>Gaps · missing pieces in real products (6)</li>
+  <li class="c-markets"><span class="dot"></span>Markets · what is emerging (6)</li>
+  <li class="c-kids"><span class="dot"></span>Kids · popular, growing, missing (6)</li>
+  <li class="c-ai"><span class="dot"></span>AI · the week’s key updates (6)</li>
+</ul>
+
+<section class="s-gaps" data-section="gaps">
+<h2><span class="chip">Gaps</span>Missing gaps in real apps and products</h2>
+<p class="section-note">Real product, the missing piece, and why nobody covers it yet.</p>
+
+<div class="item">
+  <h3><span class="n">1.1</span>Oura Ring: an Apple Health sync bug filled iPhones with up to 70 GB of junk data</h3>
+  <p><span class="label">Missing</span>A way to clear runaway third-party writes from Apple Health without risking years of personal health records, and a published fix from either company. Following a December Oura app update, owners reported Apple Health ballooning with duplicate or junk rows, overheating phones and cutting battery life to a few hours.</p>
+  <p><span class="label">Evidence</span>Cybernews and TechSonder reported on December 17 that one owner’s Apple Health database grew from 3.4 GB to 24 GB while another hit 70 GB with three-hour battery life; some users recovered only by resetting their iPhones, fearing the loss of years of health data, and neither Oura nor Apple had published a fix.</p>
+  <p><span class="label">Why open</span>Apple Health stores third-party sync data in one shared database with no bulk rollback by app or date, leaving users caught between an unusable phone and a full reset.</p>
+  <p class="src"><a href="https://cybernews.com/tech/oura-ring-bug-apple-health/">Cybernews (Dec 17, 2026)</a> · <a href="https://techsonder.com/oura-apple-health-bug-fills-iphones-and-owners-fear-deleting-years-of-data/">TechSonder (Dec 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.2</span>HotSchedules: a security outage locked restaurant teams out of schedules for days</h3>
+  <p><span class="label">Missing</span>An offline schedule copy or clear recovery timeline when a workplace scheduling vendor goes dark. On December 12, Fourth took HotSchedules systems offline after detecting suspicious activity and subsequently reset every user’s password — employees, managers and administrators — telling them to reset in a web browser rather than the mobile app.</p>
+  <p><span class="label">Evidence</span>Fourth’s customer notice confirmed the forced password reset and ongoing investigation without stating what caused the incident or whether customer data was accessed; restoration began December 14, with login errors and disruption continuing through the week.</p>
+  <p><span class="label">Why open</span>Restaurants run live shift rosters and Fair Workweek records inside one cloud portal, so when logins fail, managers and hourly staff have no verified local record of who is scheduled.</p>
+  <p class="src"><a href="https://fourth-hs.zendesk.com/hc/en-us/articles/51194858831117-Action-Required-Reset-Your-HotSchedules-Password">Fourth Support Notice (Dec 2026)</a> · <a href="https://dysruptionhub.com/fourth-hotschedules-restaurant-outage/">DysruptionHub (Dec 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.3</span>Klarna: “always included” buyer protection left out flights, tickets and virtual cards, the FTC says</h3>
+  <p><span class="label">Missing</span>Plain upfront exclusions at checkout and a reliable refund path when a buy-now-pay-later purchase fails. On December 15, Klarna agreed to pay $16 million to settle Federal Trade Commission allegations that it misled shoppers into thinking buyer protection covered every purchase with prompt refunds.</p>
+  <p><span class="label">Evidence</span>The FTC said Klarna excluded categories such as event tickets, flights, lodging and one-time virtual card purchases, and that thousands of customers were unable to get promised refunds. Klarna neither admitted nor denied the claims under the stipulated order filed in Manhattan federal court.</p>
+  <p><span class="label">Why open</span>Buy-now-pay-later checkouts promise one-tap simplicity while dispute rules sit in fine print that falls short of credit-card chargeback protections.</p>
+  <p class="src"><a href="https://apnews.com/article/klarna-bnpl-ftc-buyer-protection-refunds-0d3f16c8102ecce2c7c3c99cffee468f">AP News (Dec 15, 2026)</a> · <a href="https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/">Payments Dive (Dec 15, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.4</span>Govee: a flaw in smart Christmas lights exposed home addresses and remote control across 15 million accounts</h3>
+  <p><span class="label">Missing</span>Basic account isolation on cloud-connected holiday and home lighting. On December 17, The Verge reported that a researcher discovered he could remotely control devices across nearly 15 million Govee customer accounts from another continent — spelling “I See You” on a reporter’s backyard lights and exposing home addresses.</p>
+  <p><span class="label">Evidence</span>The Verge confirmed the researcher turned off a colleague’s outdoor lights and accessed customer account details before Govee patched the vulnerability.</p>
+  <p><span class="label">Why open</span>Inexpensive smart-home hardware still routes local fixtures through central cloud APIs where a single authorization flaw reaches millions of homes at once.</p>
+  <p class="src"><a href="https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks">The Verge (Dec 17, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.5</span>Google Search: desktop users who aren’t signed in now hit a wall after page three</h3>
+  <p><span class="label">Missing</span>Full desktop web search without signing into a Google account. On December 17, The Verge confirmed that Google Search now stops signed-out desktop users after the third page of results, showing a login prompt telling them to “verify you’re a human.”</p>
+  <p><span class="label">Evidence</span>The Verge tested the limit in Chrome and Firefox across incognito mode, guest mode and signed-out sessions, finding it triggered even when jumping straight to page four; mobile browsers were not affected.</p>
+  <p><span class="label">Why open</span>Bot and scraping defenses are increasingly tied to account sign-in rather than anonymous checks, shrinking how much of the open web works without an account.</p>
+  <p class="src"><a href="https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in">The Verge (Dec 17, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.6</span>Microsoft 365: a second outage in days knocked out Teams, SharePoint and OneDrive in Europe</h3>
+  <p><span class="label">Missing</span>Isolation between regional cloud routing layers and everyday office apps. On December 14, hours after resolving a weekend Azure outage, Microsoft began investigating a new disruption hitting Teams, SharePoint Online, OneDrive for Business, Office for the Web and Microsoft Graph, mainly across Europe.</p>
+  <p><span class="label">Evidence</span>TechCrunch and Thurrott reported the outage stemmed from an Azure Front Door networking routing issue in West Europe, forcing Microsoft to reroute traffic to alternate infrastructure for partial recovery.</p>
+  <p><span class="label">Why open</span>Putting chat, file storage and browser documents behind one shared routing layer means a single regional networking fault halts entire workplaces at once.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/">TechCrunch (Dec 14, 2026)</a> · <a href="https://www.thurrott.com/cloud/344862/microsoft-is-investing-issue-preventing-users-from-accessing-microsoft-365-services">Thurrott (Dec 14, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-markets" data-section="markets">
+<h2><span class="chip">Markets</span>Emerging markets in apps and digital products</h2>
+<p class="section-note">What is actually showing up: new categories, rounds, launches, and the forces creating demand.</p>
+
+<div class="item">
+  <h3><span class="n">2.1</span>Corporate spend platforms keep compounding: Ramp raises $3 billion at a $78 billion valuation</h3>
+  <p>On December 16, expense-management fintech Ramp announced a $3 billion primary financing round at a $78 billion valuation, its third raise of 2026 — nearly doubling its valuation in six months from $60 billion after a $1.85 billion raise earlier this year. Ramp said the capital will expand its financial platform and enterprise tools, following up on December 17 with a new SAP S/4HANA integration.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/">TechCrunch (Dec 16, 2026)</a> · <a href="https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html">PR Newswire (Dec 16, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.2</span>European digital banking scales up: Monzo raises $500 million at a $9.4 billion valuation</h3>
+  <p>On December 14, UK digital bank Monzo announced a nearly $500 million (£378 million) funding round valuing the company at $9.4 billion, up more than 60% from its previous valuation. Monzo said the new capital will fund further growth in the UK and expansion into Europe.</p>
+  <p class="src"><a href="https://www.gic.com.sg/newsroom/all/monzo-announces-500m-funding-round-at-9-4bn-valuation-to-turbocharge-growth-across-the-uk-and-europe/">GIC Newsroom (Dec 14, 2026)</a> · <a href="https://www.marketwatch.com/story/u-k-digital-bank-monzo-hits-9-4-billion-valuation-after-raising-almost-500-million-7efafc89">MarketWatch (Dec 14, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.3</span>Personal audio moves to the cloud: Spotify lets users stream and share their own uploaded files</h3>
+  <p>On December 17, Spotify began rolling out a local-files update on mobile and desktop for both free and Premium users that uploads personal music and podcast audio to the cloud for streaming on phones, smart speakers and TVs. Uploads stay out of Spotify search and charts and cannot be monetized, but can be added to playlists and shared with up to 10 people.</p>
+  <p class="src"><a href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing">The Verge (Dec 17, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.4</span>Rewarded mobile gaming draws big M&amp;A: NC Corp. agrees to buy 70% of Scrambly for $126 million</h3>
+  <p>On December 17, South Korean game publisher NC Corp. announced its mobile casual subsidiary VeroPlay will acquire a 70% stake in Milan-based rewards app operator Scrambly for $126 million, expected to close in January 2027. Founded in 2022, Scrambly pays users small rewards to play mobile games and complete tasks, showing game publishers buying user-acquisition channels directly.</p>
+  <p class="src"><a href="https://en.yna.co.kr/view/AEN20261217009600320">Yonhap News Agency (Dec 17, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.5</span>Autonomous highway freight goes commercial: Kodiak AI starts daily driverless runs in Texas</h3>
+  <p>On December 14, Kodiak AI announced it has begun daily commercial driverless freight service on public highways, hauling goods for IKEA along Interstate 45 between Dallas and Houston with no human safety operator in the cab. Kodiak joins Aurora in running unsupervised commercial freight trucks on Texas interstates.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/">TechCrunch (Dec 14, 2026)</a> · <a href="https://kodiak.ai/news/interstate-2-0-driverless-trucking">Kodiak AI (Dec 14, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.6</span>Rewards cards and SMB credit draw deals: Yonder raises $50 million, LegalZoom buys Nav for $52.5 million</h3>
+  <p>Two mid-December deals highlighted demand for consumer and small-business credit products: on December 16, UK lifestyle and travel rewards card Yonder raised $50 million (£38.6 million) co-led by Prosus Ventures after processing over $1.3 billion (£1 billion) in member spend since 2022; and on December 14, LegalZoom acquired small-business credit platform Nav for $52.5 million in cash, adding a platform used by more than 2.7 million small-business owners.</p>
+  <p class="src"><a href="https://www.prosus.com/news-insights/2026/prosus-ventures-co-leads-usd50m-round-in-rewards-card-yonder">Prosus (Dec 16, 2026)</a> · <a href="https://investors.legalzoom.com/news-releases/news-release-details/legalzoom-acquires-nav-bring-business-credit-and-funding/">LegalZoom (Dec 14, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-kids" data-section="kids">
+<h2><span class="chip">Kids</span>Kids’ apps: popular, growing, missing</h2>
+<p class="section-note">What kids and families are using, what is growing, and what is still missing.</p>
+
+<div class="item">
+  <h3><span class="n">3.1</span>Popular: Stack the States reclaims paid #1, Netflix Playground climbs to #12 free</h3>
+  <p><span class="label">Popular</span>In Appfigures’ hourly US iPhone Kids chart (checked December 21), YouTube Kids, Toca Boca World, LEGO Builder and Lingokids hold the top four free spots, while Netflix Playground rose two places from last week to 12th. Grossing is led by Toca Boca World, Lingokids and Bluey, with Reading.com’s Learn to Read climbing to fourth ahead of Kiddopia. Among paid apps, Stack the States reclaimed first place, Teach Your Monster to Read is second, and last week’s leader Jerry’s Game slipped to fifth.</p>
+  <p class="src"><a href="https://app.appfigures.com/top-apps/ios-app-store/united-states/iphone/kids">Appfigures: Top Kids Apps, US iPhone</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.2</span>Demand driver: EU fines TikTok €1.91 billion ($2 billion) over addictive design for minors</h3>
+  <p><span class="label">Demand driver</span>On December 17, the European Commission fined TikTok €1.91 billion (about $2 billion) under the Digital Services Act, finding it neglected serious risks from infinite scroll, autoplay and personalised feeds to its 189 million EU users, especially minors. Regulators ordered TikTok to disable addictive features, add screen-time breaks and block minors from nighttime use; TikTok said it will appeal.</p>
+  <p class="src"><a href="https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f">AP News (Dec 17, 2026)</a> · <a href="https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html">CNBC (Dec 17, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.3</span>Demand driver: FTC hits Google with a record $1 billion COPPA settlement over AI for kids</h3>
+  <p><span class="label">Demand driver</span>On December 16, Google agreed to pay a record $1 billion to settle Federal Trade Commission claims under the Children’s Online Privacy Protection Act (COPPA) over turning AI features on by default for children. Under the settlement, Google will let K-12 school administrators choose a version of Search without AI Overviews, AI Mode or Google Lens, and bring similar controls to parents in the months ahead.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">TechCrunch (Dec 16, 2026)</a> · <a href="https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27">AP News (Dec 16, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.4</span>Growing: Meta sets a two-hour daily scroll cap and night and school blocks for teens</h3>
+  <p><span class="label">Growing</span>On December 16, Meta announced new teen limits on Instagram and Facebook under its settlement with US state attorneys general. Starting December 16, teens receive break prompts every 15 minutes and can default to a chronological feed; starting in February 2027, accounts for users aged 13 to 17 will be capped at two hours of scrolling per day and restricted at night and during school hours.</p>
+  <p class="src"><a href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens">The Verge (Dec 16, 2026)</a> · <a href="https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/">Meta Newsroom (Dec 16, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.5</span>Growing: Marble raises £2.8 million ($3.6 million) for a voice-first kids’ world; Bing launches ad-free preschool app</h3>
+  <p><span class="label">Growing</span>Two releases this week focused on calmer, structured formats for younger kids: on December 19, Startupmag reported edtech startup Marble raised a £2.8 million ($3.6 million) pre-seed round backed by Brighteye and Jeff Dean for a voice-first interactive learning world for ages 6 to 12; and on December 15, UK studio Acamar Films launched Bing: Ready to Play!, an ad-free, offline-playable pretend-play app for ages 2 to 6.</p>
+  <p class="src"><a href="https://www.startupmag.co.uk/funding/marble-2026-funding/">Startupmag (Dec 19, 2026)</a> · <a href="https://www.c21media.net/news/acamar-films-launches-interactive-games-app-bing-ready-to-play/">C21Media (Dec 15, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.6</span>Missing: a way for families outside managed school accounts to turn off AI in Search</h3>
+  <p><span class="label">Missing</span>Google’s December 16 FTC settlement promises AI-free Search for K-12 schools and future controls for parents, but everyday families and adults still have no native off switch for AI Overviews. On December 18, the Electronic Frontier Foundation urged Google to give everyone the same choice and released its own browser extension to strip AI summaries from Search.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">TechCrunch (Dec 18, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-ai" data-section="ai">
+<h2><span class="chip">AI</span>The most important AI updates this week</h2>
+<p class="section-note">What changed and why it matters.</p>
+
+<div class="item">
+  <h3><span class="n">4.1</span>Anthropic expands safeguards to block LLM pretraining research in Claude</h3>
+  <p><span class="label">What changed</span>On December 18, Anthropic announced that starting with its next Opus model it will block research on large language model pretraining, and said it has altered training for public models since Claude Fable 5.2 to slow gains in LLM R&amp;D. Non-LLM machine learning such as finance or fraud models is not targeted, though Anthropic warned false positives will occur and users can fall back to earlier models.</p>
+  <p><span class="label">Why it matters</span>A week after barring cryptography research, Anthropic is capping how much its flagship models can accelerate frontier AI development — drawing pushback over where safety ends and competitive gating begins.</p>
+  <p class="src"><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic (Dec 18, 2026)</a> · <a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">TechCrunch (Dec 19, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.2</span>OpenAI launches Skydive, a voice-controlled desktop computer-use interface</h3>
+  <p><span class="label">What changed</span>On December 14, OpenAI launched Skydive in the ChatGPT desktop app for macOS — expanding it to Windows on December 18 — letting users speak or type tasks while the model sees the screen and clicks, types and navigates apps at more than 10× the speed of ChatGPT’s earlier computer-use tools.</p>
+  <p><span class="label">Why it matters</span>Real-time voice control over desktop apps shifts AI from answering in a chat window to driving local software directly, raising the stakes for operating-system permissions and oversight.</p>
+  <p class="src"><a href="https://openai.com/index/meet-skydive/">OpenAI (Dec 14, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.3</span>Google ships Gemini Titanium for cyber defense and Gemini Helium for fast workloads</h3>
+  <p><span class="label">What changed</span>On December 16, Google DeepMind introduced Gemini Titanium, a frontier cybersecurity model limited to vetted partners through its Fairwind Beacon tier; on December 18, Google launched Gemini Helium across the Gemini API, AI Studio, Gemini app and Search as a faster, lower-latency model for high-volume coding and multi-step workflows.</p>
+  <p><span class="label">Why it matters</span>Labs are splitting releases into tightly gated security models for vetted defenders and low-latency workhorses for everyday automation.</p>
+  <p class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google DeepMind (Dec 16, 2026)</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google DeepMind (Dec 18, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.4</span>Meta brings Muse to smart glasses and releases open-weight Muse Glimmer 1.5</h3>
+  <p><span class="label">What changed</span>On December 16, Meta began rolling out its Muse AI agent in beta to Ray-Ban and Oakley Meta smart glasses in the US for voice and camera tasks. On December 18, Meta released Muse Glimmer 1.5, a 30-billion-parameter open-weight multimodal model built to run locally on a Mac or PC with a single consumer GPU for coding and agentic work.</p>
+  <p><span class="label">Why it matters</span>Pairing wearable voice agents with a capable 30B local model marks a push to move everyday AI off cloud-only subscriptions and onto personal hardware.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/">TechCrunch (Dec 16, 2026)</a> · <a href="https://research.meta.ai/blog/muse-glimmer-1-5">Meta AI Research (Dec 18, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.5</span>Thinking Machines Lab opens limited US preview of its real-time Inkling Interaction model</h3>
+  <p><span class="label">What changed</span>On December 17, Mira Murati’s Thinking Machines Lab opened a free US web preview of Inkling Interaction, a real-time voice, video and screen-sharing model that listens and responds simultaneously, decides when to speak or stay quiet, and hands harder tasks to background agents while the conversation continues.</p>
+  <p><span class="label">Why it matters</span>Continuous, interruptible models are becoming the new contest for live tutoring, customer support and hands-on software help.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">TechCrunch (Dec 17, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.6</span>AI capital concentrates in search and agent security: Perplexity hits $35B, Cyera raises $1B</h3>
+  <p><span class="label">What changed</span>On December 14, Perplexity CEO Aravind Srinivas announced a new funding round at a $35 billion valuation with “substantial backing from Nvidia,” up from $20 billion in September 2025. Two days later, on December 16, cybersecurity startup Cyera announced a $1 billion round at a $20 billion valuation (up from $12 billion in June) for its platform securing enterprise AI agents.</p>
+  <p><span class="label">Why it matters</span>As businesses put autonomous agents inside internal tools, controlling what those agents can see and change has become a multi-billion-dollar category of its own.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">TechCrunch (Dec 14, 2026)</a> · <a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/">TechCrunch (Dec 16, 2026)</a></p>
+</div>
+</section>
+
+<p class="colophon">TheGapBrief is published by Open Mind Innovations LLC. Week 13 covers December 14 – December 21, 2026. Rankings reflect our judgment of importance; chart positions are snapshots from the cited trackers, not download counts. Company-reported figures are labeled as such.</p>
+</body>
+</html>

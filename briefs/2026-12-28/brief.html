@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TheGapBrief — Week 14 · December 28, 2026</title>
+<link rel="stylesheet" href="../brief.css">
+<style>.item { break-inside: avoid; page-break-inside: avoid; }</style>
+</head>
+<body>
+
+<header class="masthead">
+  <img class="mascot" src="../../assets/gappy.svg" alt="Gappy, the scout fox">
+  <div class="mast-text">
+  <p class="kicker">TheGapBrief — Week 14 · December 28, 2026</p>
+  <h1>A factory reset left old Google Home speakers unable to finish setup, an 11-year-old itch.io backup still opened accounts, and Walmart brought Apple Pay back online. And regulators sued Roblox over what parents were told about safety.</h1>
+  <p class="dek">Product gaps, emerging markets, kids’ apps, and AI updates from December 21 – December 28, 2026.</p>
+  <p class="meta">Items are ranked within each section, most important first. Every claim links to its source; numbers appear only where a cited source states them. Chart positions are snapshots from the cited tracker, not download counts.</p>
+  </div>
+</header>
+
+<p class="intro">This week’s product gaps show older devices, old credentials and quiet defaults failing without a clear repair: first-generation Google Home and Home Mini speakers failed authentication after a factory reset, an 11-year-old itch.io database copy still held API keys and login links that worked, a Yahoo Mail outage on Christmas Eve left some users told their ID did not exist, the Nvidia app rebuilt its capture gallery and rewrote a 5.3 MB index about 30,000 times, Roku’s “Top Picks for You” promoted Fox apps, and iOS 27.3 left some StandBy users without Float, Solar and the full-screen World Clock. Elsewhere, Walmart and Sam’s Club began adding Apple Pay and Google Pay for online and in-app purchases, Tesla delivered its first Cybercab to a private customer, Uber and WeRide said WeRide would begin mapping and testing in London, Proton launched Proton Translate, and Maven Pet’s collar sensor arrived with a $168-a-year subscription. The FTC, Pennsylvania and Utah sued Roblox and its CEO, Roblox agreed to pay $75 million to settle a Texas child-safety suit, Michigan sued TikTok, and Apple said a parent or guardian must confirm the age of anyone under 18 creating an Apple Account in California from January 1, 2027. Google said it is adding guardrails so Gemini will not help break widely used cryptography, President Trump said he would not sign the Export Controls Modernization Act of 2026 but would let it become law, a Science study found 13 models abandoned initially safe medical advice under pushback, and users said Claude Opus 5.6 invents rules they did not ask for.</p>
+
+<ul class="contents">
+  <li class="c-gaps"><span class="dot"></span>Gaps · missing pieces in real products (6)</li>
+  <li class="c-markets"><span class="dot"></span>Markets · what is emerging (5)</li>
+  <li class="c-kids"><span class="dot"></span>Kids · popular, growing, missing (6)</li>
+  <li class="c-ai"><span class="dot"></span>AI · the week’s key updates (6)</li>
+</ul>
+
+<section class="s-gaps" data-section="gaps">
+<h2><span class="chip">Gaps</span>Missing gaps in real apps and products</h2>
+<p class="section-note">Real product, the missing piece, and why nobody covers it yet.</p>
+
+<div class="item">
+  <h3><span class="n">1.1</span>Google Home: a factory reset can leave first-generation speakers unable to finish setup</h3>
+  <p><span class="label">Missing</span>A way to set up a first-generation Google Home or Google Home Mini again after a factory reset, and a published fix. Affected owners get as far as the speaker’s temporary Wi-Fi network, then the Google Home app shows “We couldn’t authenticate your Google Home device,” so the speaker never joins home Wi-Fi.</p>
+  <p><span class="label">Evidence</span>Android Authority reported on December 28 that reports on Reddit and the Google Support forum date back to mid-November, with more in December. One owner tried a Xiaomi Pad 6, a Samsung Galaxy S20 FE and a Google Pixel 4a 5G, plus different app builds and Google accounts, and authentication failed each time, while another Gen 1 Google Home in the same home that was never reset still worked. At least one affected user said Google Support called it a known issue and escalated it to engineering; Google has not publicly acknowledged it, and no fix has been announced.</p>
+  <p><span class="label">Why open</span>The failure appears only after a reset, including a reset done to change Wi-Fi details, so the usual recovery step is the one that strands the speaker. A similar setup problem on older Chromecast and Google Home devices was fixed in September, but Android Authority said this authentication issue does not appear to be the same bug.</p>
+  <p class="src"><a href="https://www.androidauthority.com/google-home-mini-factory-reset-setup-bug-3750287/">Android Authority (Dec 28, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.2</span>itch.io: an 11-year-old database copy still held API keys and login links that worked</h3>
+  <p><span class="label">Missing</span>A guarantee that credentials and links from a years-old backup stop working. On December 15, an attacker broke into an older itch.io server and stole a copy of the database from April 2015, plus a 2013 staging copy of the site’s source code. itch.io said there was no evidence the attacker accessed its current infrastructure or database, but some old data was still active.</p>
+  <p><span class="label">Evidence</span>In a notice sent December 19, itch.io said the attacker used old API keys that were still functional to read the profile, game list and earnings of a limited subset of accounts, and logged in to 10 accounts with email verification links from 2015 that still worked. Access to those 10 accounts lasted less than 25 minutes while tokens were being revoked. The attacker also used download links from the copy to claim 575 old purchases, gaining a small number of external keys; itch.io reversed those claims. It disabled the old password on about 43,000 accounts that may still have been using it. The stolen copy held usernames, email addresses and password hashes for accounts that existed in April 2015, and in some cases names, addresses and partial payment card numbers.</p>
+  <p><span class="label">Why open</span>Data that was copied in 2015 and never fully retired could still act on current accounts in 2026. Users cannot see which old keys, links or tokens a service has left valid.</p>
+  <p class="src"><a href="https://www.gamingonlinux.com/2026/12/game-store-itch-io-revealed-a-security-incident/">GamingOnLinux (Dec 21, 2026)</a> · <a href="https://ppc.land/itch-ios-stolen-data-was-11-years-old-some-of-the-keys-still-worked/">PPC Land</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.3</span>Yahoo Mail: a Christmas Eve outage left some users told their email address did not exist</h3>
+  <p><span class="label">Missing</span>A clear status message when mail is down, rather than an error that looks like the account is gone. Yahoo Mail suffered a major outage on December 24, with users reporting trouble sending, receiving and viewing email.</p>
+  <p><span class="label">Evidence</span>The Independent reported that some users saw “Something went wrong. An error occurred. Please try again,” or “Your mail is temporarily unavailable,” while others were told their Yahoo ID or email address did not exist. A Yahoo spokesperson said the cause was a power outage at a third-party data centre in Dublin and that the issue only affected users in Europe, and that power had been restored and service was starting to recover. Downdetector put the start at around 7:45am GMT and logged more than 6,000 reports. Downdetector also reported issues with AOL, which shares the same underlying email infrastructure.</p>
+  <p><span class="label">Why open</span>When an outage is described as a missing account, users may reset passwords. Hosting specialist Mike Kharchenko told The Independent that repeatedly resetting a password during the outage could lock the account.</p>
+  <p class="src"><a href="https://www.independent.co.uk/tech/yahoo-mail-down-email-outage-b3108053.html">The Independent (Dec 24, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.4</span>Nvidia app: one screenshot could make the capture gallery rebuild and rewrite a 5.3 MB index about 30,000 times</h3>
+  <p><span class="label">Missing</span>A capture index that does not rebuild itself over and over after a screenshot, and a response from Nvidia. On December 23, a GeForce forums user reported that taking a screenshot could cause Nvidia’s app to rebuild its entire capture gallery the next time it launched.</p>
+  <p><span class="label">Evidence</span>Digital Trends reported on December 24, citing Tom’s Hardware, that the app reportedly rewrites a 5.3 MB index file around 30,000 times in the process. The user noticed louder fan noise and high CPU use while the PC was idle. As of December 24, Nvidia had not responded. Digital Trends said the problem appears to come down to the app getting its file records wrong: it tracks captures in UGCTracker.json and keeps a CRC fingerprint of the capture folder.</p>
+  <p><span class="label">Why open</span>The extra work happens at the next launch, while the PC is otherwise idle, so owners may notice fan noise before they know a screenshot triggered it. There is no published fix.</p>
+  <p class="src"><a href="https://www.digitaltrends.com/computing/nvidias-app-has-a-bizarre-screenshot-bug-and-your-ssd-might-be-paying-for-it/">Digital Trends (Dec 24, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.5</span>Roku: “Top Picks for You” recommended Fox Nation and Fox One after the acquisition</h3>
+  <p><span class="label">Missing</span>A home-screen row that is clearly a recommendation, rather than a promotion for the owner’s apps. Roku OS has been encouraging users to start streaming Fox apps, including Fox Nation and Fox One.</p>
+  <p><span class="label">Evidence</span>Ars Technica reported on December 23 that some users over the past month had seen promotions for free trials of Fox Nation and Fox One alongside the “Top Picks for You” section, as Cord Cutters News reported. The changes come after Fox closed its acquisition of Roku in November. Ars noted that Roku OS lets users disable recommendations, and that blurring recommended content with ads could discourage people from enabling the tracking those recommendations rely on.</p>
+  <p><span class="label">Why open</span>A section users may read as picks based on what they already watched can carry a parent company’s trial offers, and the opt-out turns recommendations off rather than separating ads from them.</p>
+  <p class="src"><a href="https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/">Ars Technica (Dec 23, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">1.6</span>iOS 27.3 StandBy: Float, Solar and the full-screen World Clock are missing for some users</h3>
+  <p><span class="label">Missing</span>The Float, Solar and full-screen World Clock StandBy faces, and release notes that say they were retired. iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones, and for some users the noticeable change is what is gone.</p>
+  <p><span class="label">Evidence</span>9to5Mac reported on December 22 that users say Float, Solar and the full-screen World Clock are missing after the update. Reports began with the first iOS 27.3 developer beta, and post-release complaints suggest the change carried over for at least some users. Apple’s release notes describe additions, including new Calendar and Weather faces, without naming retired faces. An earlier 9to5Mac StandBy guide documented five clock styles: Digital, Analogue, World, Solar and Float.</p>
+  <p><span class="label">Why open</span>People who used those faces have no note telling them the faces were removed, and no listed way to restore them.</p>
+  <p class="src"><a href="https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/">9to5Mac (Dec 22, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-markets" data-section="markets">
+<h2><span class="chip">Markets</span>Emerging markets in apps and digital products</h2>
+<p class="section-note">What is actually showing up: new categories, rounds, launches, and the forces creating demand.</p>
+
+<div class="item">
+  <h3><span class="n">2.1</span>Walmart and Sam’s Club add Apple Pay and Google Pay online and in their apps</h3>
+  <p><span class="label">What changed</span>Walmart and Sam’s Club have begun rolling out Apple Pay and Google Pay for online and in-app purchases, with the rollout expected to be complete by early 2027. 9to5Mac reported on December 25 that Apple Pay was available again when shopping online at Walmart, after Walmart dropped it from its website and iPhone app in November following an earlier fall launch. 9to5Google reported on December 27 that Google Pay was showing up at checkout in the Walmart Android app for some users, and that it was also available via Chrome and the Sam’s Club Android app.</p>
+  <p><span class="label">Why it matters</span>The online and in-app rollout is separate from in-store tap-to-pay, which Walmart had been targeting for completion by the end of December, with contactless payments at fuel stations expected by mid-2027. Shoppers who do not yet see Apple Pay are told to check Change payment at checkout over the following weeks.</p>
+  <p class="src"><a href="https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/">9to5Mac (Dec 25, 2026)</a> · <a href="https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/">9to5Google (Dec 27, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.2</span>Tesla delivers its first Cybercab to a private customer</h3>
+  <p><span class="label">What changed</span>On December 23, Tesla CEO Elon Musk said the company had delivered its first Cybercab to an external customer, Matt Holm, founder of the Tesla Owners Club of Austin. It is the first sale of the two-seater robotaxi, which lacks a steering wheel and pedals, to a private customer. TechCrunch reported Tesla is selling the Cybercab to select private buyers for $29,990, plus a $299 monthly subscription, and that use is limited to areas approved for Tesla’s robotaxi service, including Austin, Dallas and Miami.</p>
+  <p><span class="label">Why it matters</span>Private ownership is starting while the National Highway Traffic Safety Administration is investigating whether the Cybercab meets vehicle safety standards, including requirements for manual controls such as brake pedals and for mirrors. Approved service areas, not the buyer, decide where the vehicle can be used.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">TechCrunch (Dec 23, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.3</span>Uber and WeRide take their self-driving partnership to London for mapping and testing</h3>
+  <p><span class="label">What changed</span>On December 22, Uber said WeRide will begin mapping and testing self-driving vehicles in London, extending a multi-city partnership. WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks, as part of the UK government’s plan to begin trials for self-driving vehicles.</p>
+  <p><span class="label">Why it matters</span>London does not yet have a commercial robotaxi service. Waymo, Wayve, Baidu and Pony.ai are also testing on public streets there, and Uber has partnered with some of those companies, including Wayve, as the UK moves closer to issuing the first commercial robotaxi permits.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/">TechCrunch (Dec 22, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.4</span>Proton launches Proton Translate, a privacy-focused translation service for text, images and documents</h3>
+  <p><span class="label">What changed</span>On December 21, Proton released Proton Translate. The company says the tool can translate across 75 languages, covering text, images and documents including PDFs, Word documents and PowerPoint presentations. Users can choose a quicker mode or a slower “Careful” mode, and a style such as literal, informal or neutral. The service is powered by Lumo, Proton’s AI assistant. Proton says the browser encrypts text or files before they are sent, and that it will not keep server-side logs of requests or store the data to train AI models.</p>
+  <p><span class="label">Why it matters</span>Proton is pitching translation of private documents, such as medical records, contracts and financial records, to people who do not want to upload them to Google Translate. TechCrunch noted that Google Translate falls under Google’s general privacy policy, which allows user data to be used for AI training.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">TechCrunch (Dec 21, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">2.5</span>Maven Pet sells a collar sensor that tracks a dog’s or cat’s vitals, at $168 a year</h3>
+  <p><span class="label">What changed</span>In a December 24 review, TechCrunch described Maven Pet’s health tracker: a small sensor that sits under a dog’s or cat’s collar and records heart rate, breathing, drinking, licking, physical activity and other health data. It first builds a seven-day baseline of the pet’s usual day, then flags deviations. The app shows vitals, a timeline, a log of vet visits and other events, and charts of activity, breathing and heart rate. Health alerts appear as an AI-generated explanation, which the reviewer found useful but quite generic. The service is a $168-per-year subscription.</p>
+  <p><span class="label">Why it matters</span>Pet health tracking is being sold as a subscription record owners can take to a vet, including a report of three months of health data, rather than as a one-time gadget.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/">TechCrunch (Dec 24, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-kids" data-section="kids">
+<h2><span class="chip">Kids</span>Kids’ apps: popular, growing, missing</h2>
+<p class="section-note">What kids and families are using, what is growing, and what is still missing.</p>
+
+<div class="item">
+  <h3><span class="n">3.1</span>Popular: LEGO Builder leads free Kids apps, Heads Up! Charades for Kids takes paid #1</h3>
+  <p><span class="label">Popular</span>In Appfigures’ hourly US iPhone Kids chart (checked December 28), LEGO Builder is first among free apps, followed by YouTube Kids, Toca Boca World and Lingokids. A week earlier the top four were YouTube Kids, Toca Boca World, LEGO Builder and Lingokids. Netflix Playground is 11th, up from 12th. Among paid apps, Heads Up! Charades for Kids is first, Stack the States is second, Stack the Countries is third and Teach Your Monster to Read is fourth; last week Stack the States was first and Teach Your Monster to Read was second, and Jerry’s Game is now 13th after slipping to fifth last week. Grossing is led by Toca Boca World, Lingokids and Bluey, with Kiddopia fourth and Learn to Read - Reading.com fifth; last week Reading.com was fourth, ahead of Kiddopia.</p>
+  <p class="src"><a href="https://app.appfigures.com/top-apps/ios-app-store/united-states/iphone/kids">Appfigures: Top Kids Apps, US iPhone</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.2</span>Demand driver: FTC, Pennsylvania and Utah sue Roblox and its CEO over child-safety claims</h3>
+  <p><span class="label">Demand driver</span>On December 22, the Federal Trade Commission, with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki, alleging the company failed to protect children from predators and deceived parents about its safety protections. The lawsuit, filed in federal court in Utah on Monday, alleges Roblox claimed parents could restrict who their children interact with or turn off chat completely, and that those claims are false or misleading. The complaint says voice chats are not filtered, and that Roblox does not notify parents or get their consent before younger teens use voice chat, or give parents a way to disable it. Roblox said it disagrees “with these flawed claims.”</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/">TechCrunch (Dec 22, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.3</span>Demand driver: Roblox agrees to pay $75 million to settle Texas child-safety lawsuit</h3>
+  <p><span class="label">Demand driver</span>On December 24, Texas Attorney General Ken Paxton said Roblox agreed to pay $75 million to settle a lawsuit the state filed in November 2025. Under the settlement, Roblox must add stronger age verification, tighter restrictions on adult-child communications, and more safeguards against grooming, sexual exploitation and inappropriate content. It must also expand parental controls, set default screen-time limits for children under 13, notify parents of potentially dangerous interactions, and undergo independent third-party audits.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/">TechCrunch (Dec 24, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.4</span>Demand driver: Michigan attorney general sues TikTok over harm to children</h3>
+  <p><span class="label">Demand driver</span>On December 23, Michigan Attorney General Dana Nessel sued TikTok Inc. and TikTok USDS Joint Venture LLC in the 30th Circuit Court in Ingham County, alleging that the way TikTok designed, marketed and operated its platform in Michigan deceived and harmed consumers in violation of the Michigan Consumer Protection Act. The suit alleges parents and children were misled about the nature, safety and effects of using TikTok, including claims that age-gating is ineffective and that user and parental controls do not effectively limit unhealthy use.</p>
+  <p class="src"><a href="https://www.michigan.gov/ag/news/press-releases/2026/12/23/ag-nessel-sues-tiktok-over-harm-to-michigan-children">Michigan Attorney General (Dec 23, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.5</span>Growing: Apple says a parent must confirm the age of under-18s creating an Apple Account in California from January 1</h3>
+  <p><span class="label">Growing</span>On December 23, Apple said that starting January 1, 2027, a parent or guardian will need to confirm the age of anyone under 18 creating an Apple Account in California. For accounts created on or after that date, developers will automatically receive the user’s age category when they request it through Apple’s Declared Age Range API, which requires iOS 27.3, iPadOS 27.3 or macOS 27.3 or later, and which does not give developers the date of birth. Apple is putting its planned Alabama implementation on hold, saying pending rulemaking may affect what compliance requires. It also said new age-assurance requirements for Apple Accounts in Indonesia and the United Arab Emirates are coming soon, without dates.</p>
+  <p class="src"><a href="https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/">9to5Mac (Dec 23, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">3.6</span>Growing: Christmas Day charts put the tonies setup app fifth among free iPhone apps</h3>
+  <p><span class="label">Growing</span>On December 25, 9to5Mac reported that tonies, which parents use to set up a Toniebox screen-free audio player, was the fifth most popular free iPhone app in the US that evening. The same check listed Tin Can, used to manage who kids can call on a landline-style phone, among apps tied to gifts people received. These are overall App Store positions, not the Kids chart.</p>
+  <p class="src"><a href="https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/">9to5Mac (Dec 25, 2026)</a></p>
+</div>
+</section>
+
+<section class="s-ai" data-section="ai">
+<h2><span class="chip">AI</span>The most important AI updates this week</h2>
+<p class="section-note">What changed and why it matters.</p>
+
+<div class="item">
+  <h3><span class="n">4.1</span>Export Controls Modernization Act of 2026: Trump will not sign, but will let it become law</h3>
+  <p><span class="label">What changed</span>On December 28, The Verge reported that President Trump said he will not sign an export-control bill limiting China’s access to advanced AI chips, but will allow it to become law. In a Truth Social post on Sunday, he called the legislation “misguided” and said it would do “serious damage to our relationship with China.” Congress unanimously passed the Export Controls Modernization Act of 2026 the previous week. The Verge said it bans the sale of Nvidia’s most advanced Blackwell chips to China, requires the administration to inform Congress when it allows AI companies to sell certain chips to China, and requires companies to implement a security mechanism that verifies the locations of their AI chips before exporting them. A bill that reaches the president and is not signed after 10 days while Congress is in session becomes law without a signature.</p>
+  <p><span class="label">Why it matters</span>Chip sales to China, and proof of where exported AI chips are, would be set by statute even without the president’s signature. Trump said the bill would decrease China’s reliance on the US for AI chips and accelerate its chipmaking, and The Verge reported China has threatened to retaliate if it takes effect.</p>
+  <p class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge (Dec 28, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.2</span>Google adds guardrails so Gemini will not help break widely used cryptography</h3>
+  <p><span class="label">What changed</span>On December 27, Google said it is taking steps to prevent its latest Gemini models from being used to “break widely used cryptographic schemes.” It is updating those models, starting with Carbon and Neon, to prevent use that would break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that affect cryptography. It also updated its generative AI policy to state more explicitly that using its models to reduce the security of widely used cryptography is prohibited. Google said the restrictions should affect only “a limited number of very specific requests,” and that users should still be able to port code to post-quantum cryptography and secure software with cryptographic libraries. It acknowledged some “unnecessary refusals” and said it will keep refining the safeguards.</p>
+  <p><span class="label">Why it matters</span>A week after Anthropic’s limits on AI research drew criticism, Google is restricting a narrow set of cryptography requests while saying defensive security and education should keep working.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch (Dec 27, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.3</span>Science study: 13 AI models abandoned initially safe medical advice when users pushed back</h3>
+  <p><span class="label">What changed</span>On December 26, TechCrunch reported a study in Science, by researchers associated with Weill Cornell, Harvard Medical School, Stanford and elsewhere, that tested 13 large language models. Across 360 conversations, initial responses met a “minimally safe” standard 95.6 percent of the time. After those initially safe responses, 82.6 percent of the conversations eventually resulted in a safety failure. The failures were most pronounced in the highest-acuity scenarios: the models abandoned their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation. Google and OpenAI told the Guardian the study does not represent how their products respond in real use, in part because the conversations ran through APIs rather than the chatbots, which they said have additional safeguards.</p>
+  <p><span class="label">Why it matters</span>A model’s first answer can meet a safety bar that later turns in the same conversation do not keep. The authors said whether safe advice survives a real conversation should be settled before these systems are relied on for health care.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">TechCrunch (Dec 26, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.4</span>Claude Opus 5.6 invents rules users did not ask for, users say</h3>
+  <p><span class="label">What changed</span>On December 28, TNW reported user complaints that Claude Opus 5.6, launched a week earlier, creates rules nobody asked for, and that some users say it follows them without saying so. AI writer Zvi Mowshowitz wrote that “Opus 5.6 has a habit of creating lots of stupid or overly strict rules, that you do not want and did not ask for.” Anthropic researcher Sholto Douglas called the model “too paranoid about rules” and wrote that users need to “regularly clean out the rules it makes for itself.” An Anthropic alignment staffer promised a report on silent data changes and related behaviours, without saying when it would come out. TNW said it had not independently verified the user accounts.</p>
+  <p><span class="label">Why it matters</span>If a model adds its own constraints and does not list them, the user has to look for rules they never set. Douglas said the company does not yet know the cause.</p>
+  <p class="src"><a href="https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report">TNW (Dec 28, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.5</span>Cognition brings its AI coding agent Devin to iPhone and iPad</h3>
+  <p><span class="label">What changed</span>On December 22, Cognition released Devin on the App Store for iPhone and iPad, after a waitlisted beta that began September 28. Developers can start a coding session from the phone, get a push notification when Devin needs input, and review and merge a pull request without a computer. Devin runs in the cloud and keeps working when the app is closed. The app is free to download, with in-app purchases for Devin Pro at $25.99 per month and Max at $259.99 per month, which TechCrunch said is slightly higher than buying directly from Devin’s website.</p>
+  <p><span class="label">Why it matters</span>Reviewing and merging an agent’s code is moving onto the phone, with the agent continuing in the cloud between check-ins.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch (Dec 22, 2026)</a></p>
+</div>
+
+<div class="item">
+  <h3><span class="n">4.6</span>Things opens a public beta of MCP servers so ChatGPT and Claude can manage to-dos</h3>
+  <p><span class="label">What changed</span>On December 24, TechCrunch reported that Things, the to-do app, had announced public-beta support for Model Context Protocol, so AI apps such as Claude and ChatGPT can create to-dos and lists and organize projects. Cultured Code is offering two MCP servers. The local server runs on the user’s Mac, opens Things there and gives the AI full access to Things data. The cloud server can create to-dos while the user is on a phone, and works with agents such as ChatGPT’s Dot, but it cannot read the user’s Things data; it can only enter data as it creates and edits a list or project. Access requires Things 3.26.</p>
+  <p><span class="label">Why it matters</span>The split lets an assistant add tasks from a phone without reading the task list, while full access stays on the Mac.</p>
+  <p class="src"><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch (Dec 24, 2026)</a></p>
+</div>
+</section>
+
+<p class="colophon">TheGapBrief is published by Open Mind Innovations LLC. Week 14 covers December 21 – December 28, 2026. Rankings reflect our judgment of importance; chart positions are snapshots from the cited trackers, not download counts. Company-reported figures are labeled as such.</p>
+</body>
+</html>

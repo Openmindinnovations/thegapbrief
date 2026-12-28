@@ -184,6 +184,19 @@
       "mascot_says": "This week every shortcut to the cloud left people with no local switch when things went sideways.",
       "pdf": "pdfs/thegapbrief-2026-12-21.pdf",
       "source": "briefs/2026-12-21/brief.html"
+    },
+    {
+      "week": 14,
+      "slug": "2026-12-28",
+      "label": "Week 14",
+      "date": "2026-12-28",
+      "date_label": "December 28, 2026",
+      "covering": "December 21 – December 28, 2026",
+      "title": "A factory reset left old Google Home speakers unable to finish setup, an 11-year-old itch.io backup still opened accounts, and Walmart brought Apple Pay back online. And regulators sued Roblox over what parents were told about safety.",
+      "summary": "A factory-reset bug left first-generation Google Home and Home Mini speakers unable to finish setup, an 11-year-old itch.io database copy still held API keys and login links that worked, a Yahoo Mail outage on Christmas Eve left some users told their ID did not exist, the Nvidia app rewrote a 5.3 MB index about 30,000 times, Roku’s “Top Picks for You” promoted Fox apps, and iOS 27.3 left some StandBy users without Float, Solar and the full-screen World Clock. Walmart and Sam’s Club began adding Apple Pay and Google Pay online and in their apps, Tesla delivered its first Cybercab to a private customer, Uber and WeRide said WeRide would begin mapping and testing in London, Proton launched Proton Translate, and Maven Pet’s collar sensor came with a $168-a-year subscription. The FTC, Pennsylvania and Utah sued Roblox and its CEO, Roblox agreed to pay $75 million to settle a Texas child-safety suit, Michigan sued TikTok, and Apple said a parent or guardian must confirm the age of anyone under 18 creating an Apple Account in California from January 1, 2027. President Trump said he would not sign the Export Controls Modernization Act of 2026 but would let it become law, Google added guardrails so Gemini will not help break widely used cryptography, a Science study found 13 models abandoned initially safe medical advice under pushback, and users said Claude Opus 5.6 invents rules they did not ask for.",
+      "mascot_says": "This week a reset, an old backup, and a quiet recommendation each did something the owner did not ask for.",
+      "pdf": "pdfs/thegapbrief-2026-12-28.pdf",
+      "source": "briefs/2026-12-28/brief.html"
     }
   ]
 }
